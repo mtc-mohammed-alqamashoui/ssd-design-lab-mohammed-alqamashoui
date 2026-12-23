@@ -4,7 +4,9 @@ actor Student
 
 rectangle "Course Registration" {
   usecase "Register Course" as UC1
+  usecase "Check Prerequisite" as UC2
 }
 
 Student --> UC1
+UC1 .> UC2 : <<include>>
 @enduml
