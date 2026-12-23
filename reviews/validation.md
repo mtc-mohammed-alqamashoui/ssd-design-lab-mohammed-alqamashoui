@@ -12,6 +12,7 @@
 - [x] `Course` appears in both the class diagram and the use-case narrative.
 - [x] The association is named `registers`.
 - [x] Multiplicity is documented: one Student may register for zero or more Courses.
+- [x] “Check Prerequisite” is included by “Register Course” and has a traceable responsibility.
 
 ## Traceability mini-checklist
 
